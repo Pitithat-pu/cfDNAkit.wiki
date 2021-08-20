@@ -23,4 +23,4 @@ Not only sample-wise quantification is provided by the function but also the inf
 ```
 plot_sl_ratio(sample_fragment,ylim = c(0,2.1))
 ```
-he range of S.L.Ratio is broad. It could be as high as 2 or more in sample with high contribution of ctDNA. Adjusting the plot is possible with parameter **ylim** or with other ggplot functions.
+The range of S.L.Ratio is broad. It could be as high as 2 or more in sample with high contribution of ctDNA. Adjusting the plot is possible with parameter **ylim** or with other ggplot functions.
