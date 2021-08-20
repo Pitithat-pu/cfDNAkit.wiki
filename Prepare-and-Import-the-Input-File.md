@@ -22,3 +22,7 @@ min_mapq = Minimum read mapping quality (Default 20)
 blacklist_files = Filepath to file containing blacklist regions. (Default NULL)
 
 apply_blacklist = To exclude read on the blacklist regions (Default TRUE)
+
+
+### Blacklist regions
+To introduce your customized blacklist regions, you may create a bed file or a tab-separated file where the first three columns indicate chromosome, start, and end of regions to be excluded. 
