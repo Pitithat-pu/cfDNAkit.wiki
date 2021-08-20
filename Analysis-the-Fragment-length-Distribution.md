@@ -1,6 +1,6 @@
 Majority of studies in cfDNA would like to explore the characteristic fragmentation pattern. This package can extract the length of DNA fragment inferred from mapping location of a paired-read. The overall fragment length in the sample can be extracted and visualized in a distribution plot.
 
-### Plot fragment-length distribution with **plot_fragment_dist** function by providing a list of SampleBam object.
+### Plot fragment-length distribution 
 ```
 plot_fragment_dist(list("Patient.1"=sample_bins))
 ```
