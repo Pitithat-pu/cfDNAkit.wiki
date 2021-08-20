@@ -1,7 +1,7 @@
 ## Welcome to cfdnakit Wiki
 This wiki page provides step-by-step the usage of cfdnakit package to analyse a cfDNA sample.
 
-### Installation
+## Installation
 Package was tested on R environment 4.0.0. Now only possible way to install this package is via this github repository.
 
 1. Install prerequisites packages
