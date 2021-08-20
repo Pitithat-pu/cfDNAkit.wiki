@@ -1,5 +1,5 @@
 ## Welcome to cfdnakit Wiki
-This wiki page provides step-by-step the usage of cfdnakit package to analyse a cfDNA sample.
+This wiki page provides step-by-step the usage of cfdnakit package to analyse a cfDNA sample. Recent version of package can work both human and mouse cfDNA. However, only up to step "Quantification of Short Fragmented CfDNA" the package can analyse the mouse cfDNA.
 
 ## Installation
 Package was tested on R environment 4.0.0. Now only possible way to install this package is via this github repository.
