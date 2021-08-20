@@ -26,3 +26,4 @@ apply_blacklist = To exclude read on the blacklist regions (Default TRUE)
 
 ### Blacklist regions
 To introduce your customized blacklist regions, you may create a bed file or a tab-separated file where the first three columns indicate chromosome, start, and end of regions to be excluded. Parameter 'blacklist_files' take the path to the file.
+If the sample is human cfDNA, cfdnakit will automatically filter reads locate in the ENCODE DAC blacklisted and the centromere. If you don't want to filter any regions, set apply_blacklist=FALSE.
