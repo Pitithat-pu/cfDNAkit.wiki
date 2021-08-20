@@ -1,3 +1,6 @@
+## Welcome to cfdnakit Wiki
+
+### Installation
 Package was tested on R environment 4.0.0. Now only possible way to install this package is via this github repository.
 
 1. Install prerequisites packages
