@@ -19,4 +19,8 @@ This SampleFragment contains a dataframe named **sample_profile**. This table co
 Variables with "\_*corrected" are the GC-bias and mappability corrected value. For example, S.L.Ratio*\_*corrected is the result of short.corrected / long.corrected; These value are the value to be used for further analysis.*
 
 ### Plot Genome-wide Short-fragmented Ratio
-Not only sample-wise quantification is provided by the function but also the information per genomic window. SampleFragment contains **per_bin_profile** having the similar variable as previously described**.** We can visualize S.L.Ratio extensively by function **plot_sl_ratio**.
+Not only sample-wise quantification is provided by the function but also the information per genomic window. SampleFragment contains **per_bin_profile** having the similar variable as previously described. We can visualize S.L.Ratio extensively by function **plot_sl_ratio**.
+```
+plot_sl_ratio(sample_fragment,ylim = c(0,2.1))
+```
+he range of S.L.Ratio is broad. It could be as high as 2 or more in sample with high contribution of ctDNA. Adjusting the plot is possible with parameter **ylim** or with other ggplot functions.
