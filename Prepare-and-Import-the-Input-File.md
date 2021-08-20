@@ -14,4 +14,8 @@ By default, cfdnakit will consider the sample as human cfDNA and apply the human
 sample_bins = read_bamfile(bamfile_path = "mouse1.bam", binsize = 1000,genome="mm10")
 ```
 
-
+### Optional parameters
+binsize = Size of non-overlapping windows in KB. Only 100,500 and 1000 is applicable. (Default 1000)
+min_mapq = Minimum read mapping quality (Default 20)
+blacklist_files = Filepath to file containing blacklist regions. (Default NULL)
+apply_blacklist = To exclude read on the blacklist regions (Default TRUE)
