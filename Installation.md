@@ -13,3 +13,7 @@ if(! "BiocManager" %in% rownames(installed.packages()))
 library(devtools)  ### use devtools
 install_github("Pitithat-pu/cfdnakit") ### install cfDNAKit 
 ```
+3. The installation should work fine without non-zero exit status. Try load cfdnakit package into current R session
+```
+library(cfdnakit) ### Load cfdnakit package
+```
